@@ -680,17 +680,3 @@ body.light-mode .diff-active {
   flex: 0 0 auto;
   white-space: nowrap;
 }
-/* Developer footer layout */
-body {
-  display: grid;
-  grid-template-rows: 1fr auto 1fr;
-}
-
-body > .wrap {
-  grid-row: 2;
-}
-
-body > footer {
-  grid-row: 3;
-  align-self: end;
-}
